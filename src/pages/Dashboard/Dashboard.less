@@ -1,0 +1,43 @@
+.dashboard-page {
+  padding: 24px;
+  min-height: 100%;
+
+  .statistics-row {
+    margin-bottom: 24px;
+  }
+
+  .content-row {
+    .appointment-card {
+      height: 100%;
+    }
+
+    .todo-card {
+      height: 100%;
+    }
+  }
+
+  .todo-icon {
+    color: #1890ff;
+    font-size: 16px;
+  }
+
+  .todo-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    span {
+      flex: 1;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-page {
+    padding: 16px;
+
+    .statistics-row {
+      margin-bottom: 16px;
+    }
+  }
+}

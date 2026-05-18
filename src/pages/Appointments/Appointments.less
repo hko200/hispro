@@ -1,0 +1,70 @@
+.appointments-page {
+  padding: 24px;
+  min-height: 100%;
+
+  .search-card {
+    margin-bottom: 16px;
+
+    .search-bar {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      flex-wrap: wrap;
+
+      .search-input {
+        flex: 1;
+        min-width: 200px;
+      }
+
+      .department-filter {
+        min-width: 150px;
+      }
+    }
+  }
+
+  .appointments-card {
+    .ant-table {
+      background: transparent;
+    }
+  }
+
+  .form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 24px;
+  }
+
+  .cancel-button {
+    min-width: 80px;
+  }
+
+  .submit-button {
+    min-width: 80px;
+    background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+    border: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .appointments-page {
+    padding: 16px;
+
+    .search-bar {
+      flex-direction: column;
+      align-items: stretch;
+
+      .search-input {
+        min-width: 100%;
+      }
+
+      .department-filter {
+        width: 100%;
+      }
+    }
+
+    .form-actions {
+      flex-direction: column;
+    }
+  }
+}
